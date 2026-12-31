@@ -1,8 +1,4 @@
----
-layout: post
-title: "Quick guide about the lab booking system"
-date: 2026-12-31
----
+# Quick guide about the lab booking system
 
 ## Link to the calendar
 
@@ -20,7 +16,7 @@ other labs, for some of the devices.
 - The username is your first name, no capital letter is needed.
 - On your first login click “forgot or change password?”. You will receive a verification code by email. Use the code to set your password. You can change it later if needed. 
 
-![Screenshot of the booking system]({{ "/images/booking-guide-1.png" | relative_url }})
+![Screenshot of the booking system](https://github.com/Mass-Lab/Open_Lab_Notebook_Mass_Lab/blob/master/images/booking-guide-1.png?raw=true)
 
 - At the next page, after login, click on the device you want to book a
   session to (it might take few seconds to load). The booking calendar
@@ -55,6 +51,6 @@ other labs, for some of the devices.
     use. You can also change the ending time manually, but this way is
     easier.
 
-![Screenshot of the booking system]({{ "/images/booking-guide-2.png" | relative_url }})
+![Screenshot of the booking system](https://github.com/Mass-Lab/Open_Lab_Notebook_Mass_Lab/blob/master/images/booking-guide-2.png?raw=true)
 
-![Screenshot of the booking system]({{ "/images/booking-guide-3.png" | relative_url }})
+![Screenshot of the booking system](https://github.com/Mass-Lab/Open_Lab_Notebook_Mass_Lab/blob/master/images/booking-guide-3.png?raw=true)
