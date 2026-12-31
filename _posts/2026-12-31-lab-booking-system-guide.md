@@ -24,6 +24,10 @@ other labs, for some of the devices.
 
 ## Few notes about the calendar
 
+- Booking a session on one of the Coral 1 & 2 CPUs means that you will be using one of the analysis software programs installed on them.
+  Most of these software programs can only be used by one person at a time.
+  Therefore, please make sure to **close the software you used when you finish your work**, rather than simply logging out of the CPU.
+
 - Monthly and weekly calendars are available for your convenience
   **(see images below)**. The weekly calendar is
   recommended for booking sessions in the coming few weeks.
